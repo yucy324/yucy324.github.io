@@ -1,32 +1,44 @@
 {
-  "role": {
-    "en": "Area Chair, Program Committee Member and Reviewer",
-    "zh": "领域主席、程序委员会委员与审稿人"
-  },
-  "services": [
+  "groups": [
     {
-      "name": "ACMMM 2027 (Area Chair)",
-      "year": 2027
+      "role": {
+        "en": "Area Chair",
+        "zh": "领域主席"
+      },
+      "services": [
+        {
+          "name": "ACMMM 2027",
+          "year": 2027
+        }
+      ]
     },
     {
-      "name": "ICML 2027",
-      "year": 2027
-    },
-    {
-      "name": "ICLR 2027",
-      "year": 2027
-    },
-    {
-      "name": "AAAI 2027",
-      "year": 2027
-    },
-    {
-      "name": "NeurIPS 2026",
-      "year": 2026
-    },
-    {
-      "name": "ICML 2026",
-      "year": 2026
+      "role": {
+        "en": "Program Committee Member and Reviewer",
+        "zh": "程序委员会委员与审稿人"
+      },
+      "services": [
+        {
+          "name": "ICML 2027",
+          "year": 2027
+        },
+        {
+          "name": "ICLR 2027",
+          "year": 2027
+        },
+        {
+          "name": "AAAI 2027",
+          "year": 2027
+        },
+        {
+          "name": "NeurIPS 2026",
+          "year": 2026
+        },
+        {
+          "name": "ICML 2026",
+          "year": 2026
+        }
+      ]
     }
   ]
 }

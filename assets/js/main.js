@@ -182,11 +182,21 @@ const FALLBACK = {
     ],
   },
   service: {
-    role: "Program Committee Member and Reviewer",
-    services: [
-      { name: "AAAI 2027", year: 2027 },
-      { name: "NeurIPS 2026", year: 2026 },
-      { name: "ICML 2026", year: 2026 },
+    groups: [
+      {
+        role: { en: "Area Chair", zh: "领域主席" },
+        services: [{ name: "ACMMM 2027", year: 2027 }],
+      },
+      {
+        role: { en: "Program Committee Member and Reviewer", zh: "程序委员会委员与审稿人" },
+        services: [
+          { name: "ICML 2027", year: 2027 },
+          { name: "ICLR 2027", year: 2027 },
+          { name: "AAAI 2027", year: 2027 },
+          { name: "NeurIPS 2026", year: 2026 },
+          { name: "ICML 2026", year: 2026 },
+        ],
+      },
     ],
   },
   journey: {
@@ -1833,21 +1843,29 @@ const renderAcademicService = (service) => {
     return;
   }
   serviceList.innerHTML = "";
-  const role = document.createElement("h3");
-  role.className = "academic-service-role";
-  role.textContent = getLocalizedText(service?.role || "Program Committee Member and Reviewer");
+  (service?.groups || []).forEach((group) => {
+    const services = Array.isArray(group.services) ? [...group.services] : [];
+    if (!services.length) {
+      return;
+    }
+    services.sort((a, b) => {
+      const yearA = Number(a?.year || String(a?.name || "").match(/\b(19|20)\d{2}\b/)?.[0] || 0);
+      const yearB = Number(b?.year || String(b?.name || "").match(/\b(19|20)\d{2}\b/)?.[0] || 0);
+      return yearB - yearA;
+    });
 
-  const services = Array.isArray(service?.services) ? [...service.services] : [];
-  services.sort((a, b) => {
-    const yearA = Number(a?.year || String(a?.name || "").match(/\b(19|20)\d{2}\b/)?.[0] || 0);
-    const yearB = Number(b?.year || String(b?.name || "").match(/\b(19|20)\d{2}\b/)?.[0] || 0);
-    return yearB - yearA;
+    const groupElement = document.createElement("div");
+    groupElement.className = "academic-service-group";
+    const role = document.createElement("h3");
+    role.className = "academic-service-role";
+    role.textContent = getLocalizedText(group.role);
+
+    const detail = document.createElement("p");
+    detail.className = "academic-service-summary";
+    detail.textContent = services.map((item) => getLocalizedText(item?.name || item)).filter(Boolean).join("、");
+    groupElement.append(role, detail);
+    serviceList.appendChild(groupElement);
   });
-
-  const detail = document.createElement("p");
-  detail.className = "academic-service-summary";
-  detail.textContent = services.map((item) => getLocalizedText(item?.name || item)).filter(Boolean).join("、");
-  serviceList.append(role, detail);
 };
 
 const renderLongterm = (items) => {

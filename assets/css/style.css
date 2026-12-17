@@ -814,6 +814,8 @@ body.publications-page .section {
 }
 
 .academic-service-list {
+  display: grid;
+  gap: calc(var(--space) * 1.5);
   color: var(--text-color);
 }
 
