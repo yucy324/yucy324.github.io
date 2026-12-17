@@ -127,6 +127,14 @@
                                    "en":  "One paper has been accepted by AAAI 2027",
                                    "zh":  "一篇论文被 AAAI 2027 接收"
                                }
+                  },
+                  {
+                      "date":  "2026.12",
+                      "type":  "service",
+                      "text":  {
+                                   "en":  "Invited to serve as an Area Chair for ACMMM 2027",
+                                   "zh":  "受邀担任 ACMMM 2027 领域主席（Area Chair）"
+                               }
                   }
               ]
 }

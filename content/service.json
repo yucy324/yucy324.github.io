@@ -1,9 +1,13 @@
 {
   "role": {
-    "en": "Program Committee Member and Reviewer",
-    "zh": "程序委员会委员与审稿人"
+    "en": "Area Chair, Program Committee Member and Reviewer",
+    "zh": "领域主席、程序委员会委员与审稿人"
   },
   "services": [
+    {
+      "name": "ACMMM 2027 (Area Chair)",
+      "year": 2027
+    },
     {
       "name": "ICML 2027",
       "year": 2027
