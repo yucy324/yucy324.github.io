@@ -19,6 +19,10 @@
       },
       "services": [
         {
+          "name": "CVPR 2027",
+          "year": 2027
+        },
+        {
           "name": "ICML 2027",
           "year": 2027
         },

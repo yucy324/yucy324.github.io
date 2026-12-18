@@ -151,6 +151,14 @@
                                    "en":  "Invited to serve as an Area Chair for ACMMM 2027",
                                    "zh":  "受邀担任 ACMMM 2027 领域主席（Area Chair）"
                                }
+                  },
+                  {
+                      "date":  "2026.12",
+                      "type":  "service",
+                      "text":  {
+                                   "en":  "Invited to serve as a reviewer for CVPR 2027",
+                                   "zh":  "受邀担任 CVPR 2027 审稿人"
+                               }
                   }
               ]
 }
