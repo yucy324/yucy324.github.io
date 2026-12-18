@@ -117,7 +117,8 @@
         "Evolutionary Computation"
       ],
       "level": {
-        "sci": "SCI Q1"
+        "sci": "SCI Q1",
+        "ccf": "CCF C"
       },
       "tags": [
         "Evolutionary Computation",
@@ -562,7 +563,8 @@
         "Medical"
       ],
       "level": {
-        "sci": "SCI Q1"
+        "sci": "SCI Q1",
+        "ccf": "CCF B"
       },
       "tags": [
         "Medical person identification",
@@ -688,7 +690,8 @@
       "year": "2026",
       "showOnHome": true,
       "level": [
-        "SCI Q1"
+        "SCI Q1",
+        "CCF B"
       ],
       "resources": {
         "paper": "https://www.sciencedirect.com/science/article/abs/pii/S0306457326002839"
