@@ -606,14 +606,20 @@
           "corresponding": true
         }
       ],
-      "venue": "International Joint Conferences on Artificial Intelligence (IJCAI 2026)",
+      "venue": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence (IJCAI 2026), pp. 3115–3123",
       "year": "2026",
       "showOnHome": false,
       "level": [
         "CCF B"
       ],
       "resources": {
-        "paper": "https://arxiv.org/pdf/2606.18672"
+        "paper": "https://ijcai.org/proceedings/2026/0346.pdf",
+        "code": "https://github.com/W-RMSL/scGTN",
+        "cite": "https://doi.org/10.24963/ijcai.2026/346"
+      },
+      "citation": {
+        "gbt": "Wu J, Wang Y, Yi S, et al. scGTN: Deep Siamese Graph Transformer Network for Single-cell RNA Sequencing Clustering[C]//Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence. International Joint Conferences on Artificial Intelligence Organization, 2026: 3115-3123. DOI: 10.24963/ijcai.2026/346.",
+        "bibtex": "@inproceedings{ijcai2026p346,\n  title={scGTN: Deep Siamese Graph Transformer Network for Single-cell RNA Sequencing Clustering},\n  author={Wu, Jinke and Wang, Yifan and Yi, Siyu and Yu, Caiyang and Qiao, Ziyue and Yin, Nan and Lv, Jiancheng and Ju, Wei},\n  booktitle={Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence, {IJCAI-26}},\n  publisher={International Joint Conferences on Artificial Intelligence Organization},\n  editor={Diego Calvanese},\n  pages={3115--3123},\n  year={2026},\n  month={8},\n  note={Main Track},\n  doi={10.24963/ijcai.2026/346},\n  url={https://doi.org/10.24963/ijcai.2026/346}\n}"
       }
     },
     {
