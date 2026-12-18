@@ -703,6 +703,7 @@ body.publications-page .section {
   background: linear-gradient(150deg, #ffffff 0%, #eefaf4 100%);
 }
 
+#news .timeline li.news-type-grant,
 #news .timeline li.news-type-project {
   border-left-color: #3676a8;
   background: linear-gradient(150deg, #ffffff 0%, #eef7ff 100%);
@@ -801,6 +802,7 @@ body.publications-page .section {
   background: #eaf8f0;
 }
 
+#news .news-pill-grant,
 #news .news-pill-project {
   color: #285d86;
   border-color: #bed9ee;

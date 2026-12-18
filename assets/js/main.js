@@ -1726,6 +1726,7 @@ const renderAbout = (data) => {
 const NEWS_TYPE = {
   PUBLICATION: "publication",
   SERVICE: "service",
+  GRANT: "grant",
   AWARD: "award",
   TALK: "talk",
   TEACHING: "teaching",
@@ -1744,6 +1745,9 @@ const normalizeNewsType = (item) => {
   }
   if (["service", "review", "reviewer", "editorial", "committee"].includes(rawType)) {
     return NEWS_TYPE.SERVICE;
+  }
+  if (["grant", "funding"].includes(rawType)) {
+    return NEWS_TYPE.GRANT;
   }
   if (["award", "honor", "prize"].includes(rawType)) {
     return NEWS_TYPE.AWARD;
@@ -1783,6 +1787,7 @@ const getNewsTypeLabel = (type) => {
   const labels = {
     [NEWS_TYPE.PUBLICATION]: "Publication",
     [NEWS_TYPE.SERVICE]: "Service",
+    [NEWS_TYPE.GRANT]: "Grant",
     [NEWS_TYPE.AWARD]: "Award",
     [NEWS_TYPE.TALK]: "Talk",
     [NEWS_TYPE.TEACHING]: "Teaching",
