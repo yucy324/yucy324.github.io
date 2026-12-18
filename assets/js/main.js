@@ -24,6 +24,7 @@ const aboutFeatures = document.getElementById("aboutFeatures");
 
 const longtermList = document.getElementById("longtermList");
 const newsList = document.getElementById("newsList");
+const newsToggle = document.getElementById("newsToggle");
 const serviceList = document.getElementById("serviceList");
 const journeyList = document.getElementById("journeyList");
 const pubFilterChips = document.getElementById("pubFilterChips");
@@ -86,6 +87,8 @@ const PUBLICATION_AUTHOR_ROLE_OPTIONS = [
   { label: "Corresponding/Co-corresponding", value: "caiyang-corresponding" },
 ];
 const HOME_PUBLICATION_LIMIT = 5;
+const NEWS_VISIBLE_LIMIT = 8;
+let newsExpanded = false;
 let currentPublicationCards = [];
 
 const CONTENT_BASE = window.CONTENT_BASE_PATH || "./content";
@@ -1798,6 +1801,33 @@ const getNewsTypeLabel = (type) => {
   return labels[type] || labels[NEWS_TYPE.UPDATE];
 };
 
+const updateNewsVisibility = () => {
+  const items = Array.from(newsList.children);
+  items.forEach((item, index) => {
+    const isPreview = !newsExpanded && index === NEWS_VISIBLE_LIMIT;
+    item.hidden = !newsExpanded && index > NEWS_VISIBLE_LIMIT;
+    item.classList.toggle("news-preview", isPreview);
+    if (isPreview) {
+      item.setAttribute("aria-hidden", "true");
+    } else {
+      item.removeAttribute("aria-hidden");
+    }
+  });
+  if (newsToggle) {
+    newsToggle.hidden = items.length <= NEWS_VISIBLE_LIMIT;
+    newsToggle.textContent = newsExpanded ? "Less" : "More";
+    newsToggle.setAttribute("aria-expanded", String(newsExpanded));
+  }
+};
+
+newsToggle?.addEventListener("click", () => {
+  newsExpanded = !newsExpanded;
+  updateNewsVisibility();
+  if (!newsExpanded) {
+    newsToggle.scrollIntoView({ block: "nearest" });
+  }
+});
+
 const renderNews = (items) => {
   if (!newsList) {
     return;
@@ -1841,6 +1871,7 @@ const renderNews = (items) => {
     li.appendChild(line);
     newsList.appendChild(li);
   });
+  updateNewsVisibility();
 };
 
 const renderAcademicService = (service) => {
