@@ -159,6 +159,14 @@
                                    "en":  "Invited to serve as a reviewer for CVPR 2027",
                                    "zh":  "受邀担任 CVPR 2027 审稿人"
                                }
+                  },
+                  {
+                      "date":  "2026.12",
+                      "type":  "publication",
+                      "text":  {
+                                   "en":  "One paper has been accepted by Pattern Recognition",
+                                   "zh":  "一篇论文被 Pattern Recognition 录用"
+                               }
                   }
               ]
 }
